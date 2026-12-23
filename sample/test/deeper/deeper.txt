@@ -1,0 +1,2 @@
+<img src='Japanese Train Tracks.jpg'>
+<a href="{prev}sample.html">Go Back</a>

@@ -1,0 +1,8 @@
+<p>
+	This html is in a subdirectory!</br>
+	The buttons on the side should take you back to previous pages!</br>
+	Try them!</br></br>
+	
+	<a href='{root}index.html'>Try this one too!</a></br>
+	<a href='deeper/deeper.html'>And this one also!</a>
+</p>

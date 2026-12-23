@@ -1,0 +1,4 @@
+<p>
+	This page was built: {btime}
+
+</p>

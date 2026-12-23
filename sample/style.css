@@ -1,0 +1,40 @@
+
+.navbar{
+	width: 100px;
+	float: left;
+	font-size: x-small;
+	text-align: center;
+}
+
+.page_content{
+	float: left;
+	width: 75%;
+	border-style: solid;
+	border-right-width: 4px;
+	border-bottom-width: 4px;
+	border-left-width: 0px;
+	border-top-width: 0px;
+	padding: 3px;
+	min-height: 444px;
+}
+
+.legaleeze{
+	float: left;
+	clear: right;
+	text-align: center;
+	width: 100%;
+	font-size: x-small;
+}
+/*
+.page_content{
+	background: white;
+	width: 50%;
+	margin-left: 25%;
+	margin-right: 50%;
+	border-width: 10px;
+	border-style: solid;
+	border-color: black;
+	border-radius: 20px 20px 10px 10px;
+}*/
+
+
